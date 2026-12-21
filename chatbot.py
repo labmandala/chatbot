@@ -21,7 +21,7 @@ def get_api_chat_response_message(model, messages):
 # prompt the user to ask a question
 # user_input = input("\nAsk something...\n\n")
 
-model = "gpt-3.5-turbo"
+model = "gpt-6-luna"
 
 plot_description = """In the heart of the bustling metropolis of Astoria, the old Henderson House stands as a
 silent sentinel, its imposing facade a stark contrast to the modern skyscrapers that
