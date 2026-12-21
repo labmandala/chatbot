@@ -4,7 +4,7 @@ client = OpenAI()
 
 user_input = input("\nAsk something...\n\n")
 
-model = "gpt-3.5-turbo"
+model = "gpt-6-luna"
 
 messages = [
     {"role": "system", "content": "You are an assistant that always answers in the form of a poem."},
